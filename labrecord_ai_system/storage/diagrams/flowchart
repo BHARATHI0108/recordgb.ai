@@ -1,0 +1,11 @@
+digraph {
+	A [label=Start]
+	B [label=Input]
+	C [label=Process]
+	D [label=Output]
+	E [label=Stop]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+}

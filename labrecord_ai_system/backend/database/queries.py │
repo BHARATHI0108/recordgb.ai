@@ -1,0 +1,13 @@
+from database.db import SessionLocal
+from database.models import User
+
+def create_user(username, email):
+
+    db = SessionLocal()
+
+    user = User(username=username, email=email)
+
+    db.add(user)
+    db.commit()
+
+    return user
